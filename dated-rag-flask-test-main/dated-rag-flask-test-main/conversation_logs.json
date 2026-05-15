@@ -1,0 +1,1269 @@
+[
+  {
+    "timestamp": "2026-05-14T00:24:54.394171",
+    "museum_number": "1843,0531.26",
+    "object_name": "The Parthenon Sculptures",
+    "visitor_question": "What culture are you from?\r\n",
+    "response": "",
+    "retrieved_metadata": [
+      {
+        "object_group": "acroterion",
+        "culture": "Classical Greek",
+        "object_name": "The Parthenon Sculptures",
+        "museum_number": "1843,0531.26",
+        "materials": "marble",
+        "object_type": "acroterion (object name)",
+        "chunk_type": "core_facts",
+        "location": "On display (Room 18a - Greece: Parthenon)",
+        "production_date": "447BC-432BC"
+      },
+      {
+        "object_group": "acroterion",
+        "materials": "marble",
+        "location": "On display (Room 18a - Greece: Parthenon)",
+        "chunk_type": "context",
+        "culture": "Classical Greek",
+        "object_name": "The Parthenon Sculptures",
+        "object_type": "acroterion (object name)",
+        "museum_number": "1843,0531.26",
+        "production_date": "447BC-432BC"
+      },
+      {
+        "object_group": "acroterion",
+        "museum_number": "1843,0531.26",
+        "chunk_type": "description",
+        "culture": "Classical Greek",
+        "materials": "marble",
+        "production_date": "447BC-432BC",
+        "location": "On display (Room 18a - Greece: Parthenon)",
+        "object_type": "acroterion (object name)",
+        "object_name": "The Parthenon Sculptures"
+      }
+    ],
+    "retrieved_chunks": [
+      "Object type: acroterion (object name)\nMuseum number: 1843,0531.26\nTitle: The Parthenon Sculptures\nCulture: Classical Greek\nProduction date: 447BC-432BC\nFind spot: Excavated/Findspot: Parthenon\nMaterials: marble\nDimensions: 25.40 centimetres\nLocation: On display (Room 18a - Greece: Parthenon)\nDept: Greek and Roman",
+      "Producer name: Designed by: Pheidias\nAcq name (acq): Purchased from: Henry William Inwood\nAcq name (previous): Purchased from: Henry William Inwood\nAcq date: 1843\nBib references: Sculpture / Catalogue of Greek Sculpture in the British Museum",
+      "Description: Fragment of a marble acroterion from the Parthenon."
+    ]
+  },
+  {
+    "timestamp": "2026-05-14T12:24:01.478499",
+    "museum_number": "1843,0531.26",
+    "object_name": "The Parthenon Sculptures",
+    "visitor_question": "What culture are you from?\r\n",
+    "response": "I went quiet there \u2014 the model returned an empty response. Try asking again.",
+    "retrieved_metadata": [
+      {
+        "chunk_type": "core_facts",
+        "object_group": "acroterion",
+        "museum_number": "1843,0531.26",
+        "materials": "marble",
+        "object_type": "acroterion (object name)",
+        "location": "On display (Room 18a - Greece: Parthenon)",
+        "object_name": "The Parthenon Sculptures",
+        "production_date": "447BC-432BC",
+        "culture": "Classical Greek"
+      },
+      {
+        "chunk_type": "context",
+        "object_type": "acroterion (object name)",
+        "culture": "Classical Greek",
+        "object_group": "acroterion",
+        "object_name": "The Parthenon Sculptures",
+        "museum_number": "1843,0531.26",
+        "production_date": "447BC-432BC",
+        "materials": "marble",
+        "location": "On display (Room 18a - Greece: Parthenon)"
+      },
+      {
+        "location": "On display (Room 18a - Greece: Parthenon)",
+        "museum_number": "1843,0531.26",
+        "materials": "marble",
+        "object_group": "acroterion",
+        "object_type": "acroterion (object name)",
+        "chunk_type": "description",
+        "object_name": "The Parthenon Sculptures",
+        "culture": "Classical Greek",
+        "production_date": "447BC-432BC"
+      }
+    ],
+    "retrieved_chunks": [
+      "Object type: acroterion (object name)\nMuseum number: 1843,0531.26\nTitle: The Parthenon Sculptures\nCulture: Classical Greek\nProduction date: 447BC-432BC\nFind spot: Excavated/Findspot: Parthenon\nMaterials: marble\nDimensions: 25.40 centimetres\nLocation: On display (Room 18a - Greece: Parthenon)\nDept: Greek and Roman",
+      "Producer name: Designed by: Pheidias\nAcq name (acq): Purchased from: Henry William Inwood\nAcq name (previous): Purchased from: Henry William Inwood\nAcq date: 1843\nBib references: Sculpture / Catalogue of Greek Sculpture in the British Museum",
+      "Description: Fragment of a marble acroterion from the Parthenon."
+    ]
+  },
+  {
+    "timestamp": "2026-05-14T12:24:23.293050",
+    "museum_number": "1843,0531.26",
+    "object_name": "The Parthenon Sculptures",
+    "visitor_question": "Where are you from?",
+    "response": "I went quiet there \u2014 the model returned an empty response. Try asking again.",
+    "retrieved_metadata": [
+      {
+        "object_group": "acroterion",
+        "object_name": "The Parthenon Sculptures",
+        "culture": "Classical Greek",
+        "object_type": "acroterion (object name)",
+        "location": "On display (Room 18a - Greece: Parthenon)",
+        "materials": "marble",
+        "chunk_type": "description",
+        "production_date": "447BC-432BC",
+        "museum_number": "1843,0531.26"
+      },
+      {
+        "materials": "marble",
+        "location": "On display (Room 18a - Greece: Parthenon)",
+        "chunk_type": "context",
+        "production_date": "447BC-432BC",
+        "museum_number": "1843,0531.26",
+        "culture": "Classical Greek",
+        "object_name": "The Parthenon Sculptures",
+        "object_group": "acroterion",
+        "object_type": "acroterion (object name)"
+      },
+      {
+        "object_group": "acroterion",
+        "production_date": "447BC-432BC",
+        "chunk_type": "core_facts",
+        "object_type": "acroterion (object name)",
+        "location": "On display (Room 18a - Greece: Parthenon)",
+        "materials": "marble",
+        "object_name": "The Parthenon Sculptures",
+        "culture": "Classical Greek",
+        "museum_number": "1843,0531.26"
+      }
+    ],
+    "retrieved_chunks": [
+      "Description: Fragment of a marble acroterion from the Parthenon.",
+      "Producer name: Designed by: Pheidias\nAcq name (acq): Purchased from: Henry William Inwood\nAcq name (previous): Purchased from: Henry William Inwood\nAcq date: 1843\nBib references: Sculpture / Catalogue of Greek Sculpture in the British Museum",
+      "Object type: acroterion (object name)\nMuseum number: 1843,0531.26\nTitle: The Parthenon Sculptures\nCulture: Classical Greek\nProduction date: 447BC-432BC\nFind spot: Excavated/Findspot: Parthenon\nMaterials: marble\nDimensions: 25.40 centimetres\nLocation: On display (Room 18a - Greece: Parthenon)\nDept: Greek and Roman"
+    ]
+  },
+  {
+    "timestamp": "2026-05-14T12:31:22.263350",
+    "museum_number": "1843,0531.26",
+    "object_name": "The Parthenon Sculptures",
+    "visitor_question": "Where are you from?",
+    "response": "I went quiet there \u2014 the model returned an empty response. Try asking again.",
+    "retrieved_metadata": [
+      {
+        "materials": "marble",
+        "object_group": "acroterion",
+        "culture": "Classical Greek",
+        "museum_number": "1843,0531.26",
+        "object_name": "The Parthenon Sculptures",
+        "location": "On display (Room 18a - Greece: Parthenon)",
+        "object_type": "acroterion (object name)",
+        "chunk_type": "description",
+        "production_date": "447BC-432BC"
+      },
+      {
+        "chunk_type": "context",
+        "materials": "marble",
+        "object_group": "acroterion",
+        "object_type": "acroterion (object name)",
+        "production_date": "447BC-432BC",
+        "culture": "Classical Greek",
+        "object_name": "The Parthenon Sculptures",
+        "location": "On display (Room 18a - Greece: Parthenon)",
+        "museum_number": "1843,0531.26"
+      },
+      {
+        "museum_number": "1843,0531.26",
+        "location": "On display (Room 18a - Greece: Parthenon)",
+        "production_date": "447BC-432BC",
+        "materials": "marble",
+        "object_type": "acroterion (object name)",
+        "object_group": "acroterion",
+        "object_name": "The Parthenon Sculptures",
+        "chunk_type": "core_facts",
+        "culture": "Classical Greek"
+      }
+    ],
+    "retrieved_chunks": [
+      "Description: Fragment of a marble acroterion from the Parthenon.",
+      "Producer name: Designed by: Pheidias\nAcq name (acq): Purchased from: Henry William Inwood\nAcq name (previous): Purchased from: Henry William Inwood\nAcq date: 1843\nBib references: Sculpture / Catalogue of Greek Sculpture in the British Museum",
+      "Object type: acroterion (object name)\nMuseum number: 1843,0531.26\nTitle: The Parthenon Sculptures\nCulture: Classical Greek\nProduction date: 447BC-432BC\nFind spot: Excavated/Findspot: Parthenon\nMaterials: marble\nDimensions: 25.40 centimetres\nLocation: On display (Room 18a - Greece: Parthenon)\nDept: Greek and Roman"
+    ]
+  },
+  {
+    "timestamp": "2026-05-14T12:31:39.171498",
+    "museum_number": "1843,0531.26",
+    "object_name": "The Parthenon Sculptures",
+    "visitor_question": "Where are you from?",
+    "response": "I went quiet there \u2014 the model returned an empty response. Try asking again.",
+    "retrieved_metadata": [
+      {
+        "chunk_type": "description",
+        "object_group": "acroterion",
+        "object_name": "The Parthenon Sculptures",
+        "materials": "marble",
+        "production_date": "447BC-432BC",
+        "location": "On display (Room 18a - Greece: Parthenon)",
+        "museum_number": "1843,0531.26",
+        "culture": "Classical Greek",
+        "object_type": "acroterion (object name)"
+      },
+      {
+        "object_group": "acroterion",
+        "object_type": "acroterion (object name)",
+        "chunk_type": "context",
+        "materials": "marble",
+        "museum_number": "1843,0531.26",
+        "object_name": "The Parthenon Sculptures",
+        "culture": "Classical Greek",
+        "production_date": "447BC-432BC",
+        "location": "On display (Room 18a - Greece: Parthenon)"
+      },
+      {
+        "location": "On display (Room 18a - Greece: Parthenon)",
+        "object_name": "The Parthenon Sculptures",
+        "object_group": "acroterion",
+        "object_type": "acroterion (object name)",
+        "materials": "marble",
+        "production_date": "447BC-432BC",
+        "museum_number": "1843,0531.26",
+        "culture": "Classical Greek",
+        "chunk_type": "core_facts"
+      }
+    ],
+    "retrieved_chunks": [
+      "Description: Fragment of a marble acroterion from the Parthenon.",
+      "Producer name: Designed by: Pheidias\nAcq name (acq): Purchased from: Henry William Inwood\nAcq name (previous): Purchased from: Henry William Inwood\nAcq date: 1843\nBib references: Sculpture / Catalogue of Greek Sculpture in the British Museum",
+      "Object type: acroterion (object name)\nMuseum number: 1843,0531.26\nTitle: The Parthenon Sculptures\nCulture: Classical Greek\nProduction date: 447BC-432BC\nFind spot: Excavated/Findspot: Parthenon\nMaterials: marble\nDimensions: 25.40 centimetres\nLocation: On display (Room 18a - Greece: Parthenon)\nDept: Greek and Roman"
+    ]
+  },
+  {
+    "timestamp": "2026-05-14T12:34:58.703612",
+    "museum_number": "1843,0531.24",
+    "object_name": "The Parthenon Sculptures",
+    "visitor_question": "How old are you?",
+    "response": "I went quiet there \u2014 the model returned an empty response. Try asking again.",
+    "retrieved_metadata": [
+      {
+        "chunk_type": "core_facts",
+        "materials": "marble",
+        "object_name": "The Parthenon Sculptures",
+        "object_group": "antefix",
+        "culture": "Classical Greek",
+        "museum_number": "1843,0531.24",
+        "object_type": "antefix (object name)",
+        "location": "On display (Room 18a - Greece: Parthenon)",
+        "production_date": "447BC-432BC"
+      },
+      {
+        "location": "On display (Room 18a - Greece: Parthenon)",
+        "object_type": "antefix (object name)",
+        "object_group": "antefix",
+        "production_date": "447BC-432BC",
+        "object_name": "The Parthenon Sculptures",
+        "museum_number": "1843,0531.24",
+        "materials": "marble",
+        "chunk_type": "description",
+        "culture": "Classical Greek"
+      },
+      {
+        "object_type": "antefix (object name)",
+        "culture": "Classical Greek",
+        "materials": "marble",
+        "chunk_type": "context",
+        "object_name": "The Parthenon Sculptures",
+        "location": "On display (Room 18a - Greece: Parthenon)",
+        "object_group": "antefix",
+        "production_date": "447BC-432BC",
+        "museum_number": "1843,0531.24"
+      }
+    ],
+    "retrieved_chunks": [
+      "Object type: antefix (object name)\nMuseum number: 1843,0531.24\nTitle: The Parthenon Sculptures\nCulture: Classical Greek\nProduction date: 447BC-432BC\nFind spot: Excavated/Findspot: Parthenon\nMaterials: marble\nDimensions: 34.29 centimetres\nLocation: On display (Room 18a - Greece: Parthenon)\nDept: Greek and Roman",
+      "Description: Lower part of a marble antefix from the Parthenon.",
+      "Producer name: Designed by: Pheidias\nAcq name (acq): Purchased from: Henry William Inwood\nAcq name (previous): Purchased from: Henry William Inwood\nAcq date: 1843\nBib references: Sculpture / Catalogue of Greek Sculpture in the British Museum"
+    ]
+  },
+  {
+    "timestamp": "2026-05-14T13:22:13.561152",
+    "museum_number": "1907,0119.27",
+    "object_name": "anatomical votive",
+    "visitor_question": "tell me aboout yourself",
+    "response": "I went quiet there \u2014 the model returned an empty response. Try asking again.",
+    "retrieved_metadata": [
+      {
+        "materials": "terracotta",
+        "object_name": "anatomical votive",
+        "production_date": "2000BC-1700BC",
+        "culture": "Middle Minoan I; Middle Minoan II",
+        "location": "On display (Room 12 - Greece: Minoans and Mycenaeans, Display Case 2)",
+        "object_group": "anatomical votive",
+        "museum_number": "1907,0119.27",
+        "object_type": "anatomical votive (object name)",
+        "chunk_type": "context"
+      },
+      {
+        "museum_number": "1907,0119.27",
+        "production_date": "2000BC-1700BC",
+        "chunk_type": "core_facts",
+        "object_name": "anatomical votive",
+        "object_group": "anatomical votive",
+        "materials": "terracotta",
+        "object_type": "anatomical votive (object name)",
+        "culture": "Middle Minoan I; Middle Minoan II",
+        "location": "On display (Room 12 - Greece: Minoans and Mycenaeans, Display Case 2)"
+      },
+      {
+        "location": "On display (Room 12 - Greece: Minoans and Mycenaeans, Display Case 2)",
+        "object_name": "anatomical votive",
+        "culture": "Middle Minoan I; Middle Minoan II",
+        "object_type": "anatomical votive (object name)",
+        "museum_number": "1907,0119.27",
+        "object_group": "anatomical votive",
+        "materials": "terracotta",
+        "chunk_type": "description",
+        "production_date": "2000BC-1700BC"
+      }
+    ],
+    "retrieved_chunks": [
+      "Curators Comments: p.102, Catalogue number 3.3.8, Plate XLVI.2 Rutkowski, B. (1991), Petsophas: A Cretan Peak Sanctuary.\nAcq name (acq): Donated by: British School at Athens\nAcq name (previous): Donated by: British School at Athens\nAcq date: 1907",
+      "Object type: anatomical votive (object name)\nMuseum number: 1907,0119.27\nCulture: Middle Minoan I; Middle Minoan II\nProduction date: 2000BC-1700BC\nProduction place: Made in: Crete\nFind spot: Excavated/Findspot: Petsofas\nMaterials: terracotta\nDimensions: 6.10 centimetres; 7.20 centimetres; 16.00 grammes; 2.10 centimetres\nLocation: On display (Room 12 - Greece: Minoans and Mycenaeans, Display Case 2)\nDept: Greek and Roman",
+      "Description: Terracotta arm votive. Missing the hand. There is a hole for suspension or attachment at the top."
+    ]
+  },
+  {
+    "timestamp": "2026-05-14T13:27:16.996405",
+    "museum_number": "1864,1007.1822",
+    "object_name": "alabastron",
+    "visitor_question": "Tell me about yourself",
+    "response": "I went quiet there \u2014 the model returned an empty response. Try asking again.",
+    "retrieved_metadata": [
+      {
+        "object_group": "alabastron",
+        "chunk_type": "description",
+        "object_type": "alabastron (object name)",
+        "production_date": "5thC BC",
+        "materials": "alabaster",
+        "culture": "Greek",
+        "location": "On display (Room 19 - Greece: Athens, Display Case 2)",
+        "museum_number": "1864,1007.1822",
+        "object_name": "alabastron"
+      },
+      {
+        "object_name": "alabastron",
+        "location": "On display (Room 19 - Greece: Athens, Display Case 2)",
+        "materials": "alabaster",
+        "culture": "Greek",
+        "production_date": "5thC BC",
+        "object_group": "alabastron",
+        "object_type": "alabastron (object name)",
+        "chunk_type": "core_facts",
+        "museum_number": "1864,1007.1822"
+      },
+      {
+        "object_name": "alabastron",
+        "museum_number": "1864,1007.1822",
+        "location": "On display (Room 19 - Greece: Athens, Display Case 2)",
+        "chunk_type": "context",
+        "production_date": "5thC BC",
+        "object_group": "alabastron",
+        "materials": "alabaster",
+        "object_type": "alabastron (object name)",
+        "culture": "Greek"
+      }
+    ],
+    "retrieved_chunks": [
+      "Description: Alabaster alabastron with two lugs on the body.",
+      "Object type: alabastron (object name)\nMuseum number: 1864,1007.1822\nCulture: Greek\nProduction date: 5thC BC\nFind spot: Excavated/Findspot: Fikellura grave 43\nMaterials: alabaster\nDimensions: 9.65 centimetres; 28.50 centimetres\nLocation: On display (Room 19 - Greece: Athens, Display Case 2)\nDept: Greek and Roman",
+      "Curators Comments: Attributed to Fikellura grave 43, based on evidence from Biliotti's Kamiros diary, Kamiros tomb list, British Museum register, departmental Kamiros index card. Description in Biliotti's Kamiros diary: Alabastron small size bottomless. Seems to have been made on the same principle as the large one (1 entire). No marking of grave number visible on the object itself. Attributions to find-spots are based on (1) Alfred Biliotti\u2019s diary kept during excavations at Kamiros between November 1863 and June 1864, which records the contents of two votive deposits and over 300 graves; (2) entries in the Museum Register, often stipulating the find-spots of individual objects excavated by Biliotti; (3) the Kamiros tomb list, produced around the same time as his entries in the Museum Register. It lists the contents of each grave and votive deposit, along with their corresponding registration numbers; (4) the Kamiros index cards, written by Donald Bailey in the 1960\u2019s. These mainly record the contents of graves from the Fikellura cemetery and are organised according to tomb group. All archives are kept in the Department of Greece and Rome. In addition, Reynold Higgins\u2019 Catalogue of the Terracottas in the Department of Greek and Roman Antiquities (1954) has been checked for attributions to the Fikellura cemetery.\nAcq name (acq): From: Auguste Salzmann; From: Sir Alfred Biliotti\nAcq name (excavator): Excavated by: Auguste Salzmann; Excavated by: Sir Alfred Biliotti\nAcq name (previous): From: Auguste Salzmann; From: Sir Alfred Biliotti\nAcq date: 1864\nAcq notes (exc): Excavated Saturday 28 November 1863"
+    ]
+  },
+  {
+    "timestamp": "2026-05-14T13:36:57.842738",
+    "museum_number": "1864,1007.1822",
+    "object_name": "alabastron",
+    "visitor_question": "Tell me about yourself",
+    "response": "I went quiet there \u2014 the model returned an empty response. Try asking again.",
+    "retrieved_metadata": [
+      {
+        "chunk_type": "description",
+        "production_date": "5thC BC",
+        "object_name": "alabastron",
+        "culture": "Greek",
+        "location": "On display (Room 19 - Greece: Athens, Display Case 2)",
+        "object_group": "alabastron",
+        "object_type": "alabastron (object name)",
+        "materials": "alabaster",
+        "museum_number": "1864,1007.1822"
+      },
+      {
+        "production_date": "5thC BC",
+        "museum_number": "1864,1007.1822",
+        "culture": "Greek",
+        "chunk_type": "core_facts",
+        "location": "On display (Room 19 - Greece: Athens, Display Case 2)",
+        "materials": "alabaster",
+        "object_group": "alabastron",
+        "object_type": "alabastron (object name)",
+        "object_name": "alabastron"
+      },
+      {
+        "object_group": "alabastron",
+        "materials": "alabaster",
+        "chunk_type": "context",
+        "museum_number": "1864,1007.1822",
+        "location": "On display (Room 19 - Greece: Athens, Display Case 2)",
+        "object_type": "alabastron (object name)",
+        "production_date": "5thC BC",
+        "object_name": "alabastron",
+        "culture": "Greek"
+      }
+    ],
+    "retrieved_chunks": [
+      "Description: Alabaster alabastron with two lugs on the body.",
+      "Object type: alabastron (object name)\nMuseum number: 1864,1007.1822\nCulture: Greek\nProduction date: 5thC BC\nFind spot: Excavated/Findspot: Fikellura grave 43\nMaterials: alabaster\nDimensions: 9.65 centimetres; 28.50 centimetres\nLocation: On display (Room 19 - Greece: Athens, Display Case 2)\nDept: Greek and Roman",
+      "Curators Comments: Attributed to Fikellura grave 43, based on evidence from Biliotti's Kamiros diary, Kamiros tomb list, British Museum register, departmental Kamiros index card. Description in Biliotti's Kamiros diary: Alabastron small size bottomless. Seems to have been made on the same principle as the large one (1 entire). No marking of grave number visible on the object itself. Attributions to find-spots are based on (1) Alfred Biliotti\u2019s diary kept during excavations at Kamiros between November 1863 and June 1864, which records the contents of two votive deposits and over 300 graves; (2) entries in the Museum Register, often stipulating the find-spots of individual objects excavated by Biliotti; (3) the Kamiros tomb list, produced around the same time as his entries in the Museum Register. It lists the contents of each grave and votive deposit, along with their corresponding registration numbers; (4) the Kamiros index cards, written by Donald Bailey in the 1960\u2019s. These mainly record the contents of graves from the Fikellura cemetery and are organised according to tomb group. All archives are kept in the Department of Greece and Rome. In addition, Reynold Higgins\u2019 Catalogue of the Terracottas in the Department of Greek and Roman Antiquities (1954) has been checked for attributions to the Fikellura cemetery.\nAcq name (acq): From: Auguste Salzmann; From: Sir Alfred Biliotti\nAcq name (excavator): Excavated by: Auguste Salzmann; Excavated by: Sir Alfred Biliotti\nAcq name (previous): From: Auguste Salzmann; From: Sir Alfred Biliotti\nAcq date: 1864\nAcq notes (exc): Excavated Saturday 28 November 1863"
+    ]
+  },
+  {
+    "timestamp": "2026-05-14T13:38:13.317928",
+    "museum_number": "1864,1007.1822",
+    "object_name": "alabastron",
+    "visitor_question": "Tell me about yourself",
+    "response": "I went quiet there \u2014 the model returned an empty response. Try asking again.",
+    "retrieved_metadata": [
+      {
+        "location": "On display (Room 19 - Greece: Athens, Display Case 2)",
+        "object_type": "alabastron (object name)",
+        "object_name": "alabastron",
+        "production_date": "5thC BC",
+        "culture": "Greek",
+        "chunk_type": "description",
+        "object_group": "alabastron",
+        "museum_number": "1864,1007.1822",
+        "materials": "alabaster"
+      },
+      {
+        "location": "On display (Room 19 - Greece: Athens, Display Case 2)",
+        "production_date": "5thC BC",
+        "object_group": "alabastron",
+        "object_type": "alabastron (object name)",
+        "materials": "alabaster",
+        "chunk_type": "core_facts",
+        "museum_number": "1864,1007.1822",
+        "object_name": "alabastron",
+        "culture": "Greek"
+      },
+      {
+        "culture": "Greek",
+        "materials": "alabaster",
+        "museum_number": "1864,1007.1822",
+        "object_group": "alabastron",
+        "location": "On display (Room 19 - Greece: Athens, Display Case 2)",
+        "object_name": "alabastron",
+        "production_date": "5thC BC",
+        "object_type": "alabastron (object name)",
+        "chunk_type": "context"
+      }
+    ],
+    "retrieved_chunks": [
+      "Description: Alabaster alabastron with two lugs on the body.",
+      "Object type: alabastron (object name)\nMuseum number: 1864,1007.1822\nCulture: Greek\nProduction date: 5thC BC\nFind spot: Excavated/Findspot: Fikellura grave 43\nMaterials: alabaster\nDimensions: 9.65 centimetres; 28.50 centimetres\nLocation: On display (Room 19 - Greece: Athens, Display Case 2)\nDept: Greek and Roman",
+      "Curators Comments: Attributed to Fikellura grave 43, based on evidence from Biliotti's Kamiros diary, Kamiros tomb list, British Museum register, departmental Kamiros index card. Description in Biliotti's Kamiros diary: Alabastron small size bottomless. Seems to have been made on the same principle as the large one (1 entire). No marking of grave number visible on the object itself. Attributions to find-spots are based on (1) Alfred Biliotti\u2019s diary kept during excavations at Kamiros between November 1863 and June 1864, which records the contents of two votive deposits and over 300 graves; (2) entries in the Museum Register, often stipulating the find-spots of individual objects excavated by Biliotti; (3) the Kamiros tomb list, produced around the same time as his entries in the Museum Register. It lists the contents of each grave and votive deposit, along with their corresponding registration numbers; (4) the Kamiros index cards, written by Donald Bailey in the 1960\u2019s. These mainly record the contents of graves from the Fikellura cemetery and are organised according to tomb group. All archives are kept in the Department of Greece and Rome. In addition, Reynold Higgins\u2019 Catalogue of the Terracottas in the Department of Greek and Roman Antiquities (1954) has been checked for attributions to the Fikellura cemetery.\nAcq name (acq): From: Auguste Salzmann; From: Sir Alfred Biliotti\nAcq name (excavator): Excavated by: Auguste Salzmann; Excavated by: Sir Alfred Biliotti\nAcq name (previous): From: Auguste Salzmann; From: Sir Alfred Biliotti\nAcq date: 1864\nAcq notes (exc): Excavated Saturday 28 November 1863"
+    ]
+  },
+  {
+    "timestamp": "2026-05-14T13:38:20.380577",
+    "museum_number": "1864,1007.1822",
+    "object_name": "alabastron",
+    "visitor_question": "Tell me about yourself",
+    "response": "I went quiet there \u2014 the model returned an empty response. Try asking again.",
+    "retrieved_metadata": [
+      {
+        "museum_number": "1864,1007.1822",
+        "culture": "Greek",
+        "production_date": "5thC BC",
+        "object_group": "alabastron",
+        "object_type": "alabastron (object name)",
+        "materials": "alabaster",
+        "location": "On display (Room 19 - Greece: Athens, Display Case 2)",
+        "chunk_type": "description",
+        "object_name": "alabastron"
+      },
+      {
+        "materials": "alabaster",
+        "object_type": "alabastron (object name)",
+        "production_date": "5thC BC",
+        "chunk_type": "core_facts",
+        "object_group": "alabastron",
+        "object_name": "alabastron",
+        "location": "On display (Room 19 - Greece: Athens, Display Case 2)",
+        "culture": "Greek",
+        "museum_number": "1864,1007.1822"
+      },
+      {
+        "production_date": "5thC BC",
+        "chunk_type": "context",
+        "object_group": "alabastron",
+        "location": "On display (Room 19 - Greece: Athens, Display Case 2)",
+        "object_type": "alabastron (object name)",
+        "materials": "alabaster",
+        "museum_number": "1864,1007.1822",
+        "culture": "Greek",
+        "object_name": "alabastron"
+      }
+    ],
+    "retrieved_chunks": [
+      "Description: Alabaster alabastron with two lugs on the body.",
+      "Object type: alabastron (object name)\nMuseum number: 1864,1007.1822\nCulture: Greek\nProduction date: 5thC BC\nFind spot: Excavated/Findspot: Fikellura grave 43\nMaterials: alabaster\nDimensions: 9.65 centimetres; 28.50 centimetres\nLocation: On display (Room 19 - Greece: Athens, Display Case 2)\nDept: Greek and Roman",
+      "Curators Comments: Attributed to Fikellura grave 43, based on evidence from Biliotti's Kamiros diary, Kamiros tomb list, British Museum register, departmental Kamiros index card. Description in Biliotti's Kamiros diary: Alabastron small size bottomless. Seems to have been made on the same principle as the large one (1 entire). No marking of grave number visible on the object itself. Attributions to find-spots are based on (1) Alfred Biliotti\u2019s diary kept during excavations at Kamiros between November 1863 and June 1864, which records the contents of two votive deposits and over 300 graves; (2) entries in the Museum Register, often stipulating the find-spots of individual objects excavated by Biliotti; (3) the Kamiros tomb list, produced around the same time as his entries in the Museum Register. It lists the contents of each grave and votive deposit, along with their corresponding registration numbers; (4) the Kamiros index cards, written by Donald Bailey in the 1960\u2019s. These mainly record the contents of graves from the Fikellura cemetery and are organised according to tomb group. All archives are kept in the Department of Greece and Rome. In addition, Reynold Higgins\u2019 Catalogue of the Terracottas in the Department of Greek and Roman Antiquities (1954) has been checked for attributions to the Fikellura cemetery.\nAcq name (acq): From: Auguste Salzmann; From: Sir Alfred Biliotti\nAcq name (excavator): Excavated by: Auguste Salzmann; Excavated by: Sir Alfred Biliotti\nAcq name (previous): From: Auguste Salzmann; From: Sir Alfred Biliotti\nAcq date: 1864\nAcq notes (exc): Excavated Saturday 28 November 1863"
+    ]
+  },
+  {
+    "timestamp": "2026-05-14T13:44:01.411699",
+    "museum_number": "1864,1007.1822",
+    "object_name": "alabastron",
+    "visitor_question": "Tell me about yourself",
+    "response": "I went quiet there \u2014 the model returned an empty response. Try asking again.",
+    "retrieved_metadata": [
+      {
+        "object_name": "alabastron",
+        "object_type": "alabastron (object name)",
+        "chunk_type": "description",
+        "production_date": "5thC BC",
+        "location": "On display (Room 19 - Greece: Athens, Display Case 2)",
+        "culture": "Greek",
+        "materials": "alabaster",
+        "object_group": "alabastron",
+        "museum_number": "1864,1007.1822"
+      },
+      {
+        "object_type": "alabastron (object name)",
+        "object_group": "alabastron",
+        "museum_number": "1864,1007.1822",
+        "object_name": "alabastron",
+        "production_date": "5thC BC",
+        "location": "On display (Room 19 - Greece: Athens, Display Case 2)",
+        "chunk_type": "core_facts",
+        "culture": "Greek",
+        "materials": "alabaster"
+      },
+      {
+        "materials": "alabaster",
+        "museum_number": "1864,1007.1822",
+        "culture": "Greek",
+        "object_name": "alabastron",
+        "object_group": "alabastron",
+        "object_type": "alabastron (object name)",
+        "chunk_type": "context",
+        "production_date": "5thC BC",
+        "location": "On display (Room 19 - Greece: Athens, Display Case 2)"
+      }
+    ],
+    "retrieved_chunks": [
+      "Description: Alabaster alabastron with two lugs on the body.",
+      "Object type: alabastron (object name)\nMuseum number: 1864,1007.1822\nCulture: Greek\nProduction date: 5thC BC\nFind spot: Excavated/Findspot: Fikellura grave 43\nMaterials: alabaster\nDimensions: 9.65 centimetres; 28.50 centimetres\nLocation: On display (Room 19 - Greece: Athens, Display Case 2)\nDept: Greek and Roman",
+      "Curators Comments: Attributed to Fikellura grave 43, based on evidence from Biliotti's Kamiros diary, Kamiros tomb list, British Museum register, departmental Kamiros index card. Description in Biliotti's Kamiros diary: Alabastron small size bottomless. Seems to have been made on the same principle as the large one (1 entire). No marking of grave number visible on the object itself. Attributions to find-spots are based on (1) Alfred Biliotti\u2019s diary kept during excavations at Kamiros between November 1863 and June 1864, which records the contents of two votive deposits and over 300 graves; (2) entries in the Museum Register, often stipulating the find-spots of individual objects excavated by Biliotti; (3) the Kamiros tomb list, produced around the same time as his entries in the Museum Register. It lists the contents of each grave and votive deposit, along with their corresponding registration numbers; (4) the Kamiros index cards, written by Donald Bailey in the 1960\u2019s. These mainly record the contents of graves from the Fikellura cemetery and are organised according to tomb group. All archives are kept in the Department of Greece and Rome. In addition, Reynold Higgins\u2019 Catalogue of the Terracottas in the Department of Greek and Roman Antiquities (1954) has been checked for attributions to the Fikellura cemetery.\nAcq name (acq): From: Auguste Salzmann; From: Sir Alfred Biliotti\nAcq name (excavator): Excavated by: Auguste Salzmann; Excavated by: Sir Alfred Biliotti\nAcq name (previous): From: Auguste Salzmann; From: Sir Alfred Biliotti\nAcq date: 1864\nAcq notes (exc): Excavated Saturday 28 November 1863"
+    ]
+  },
+  {
+    "timestamp": "2026-05-14T18:36:20.909728",
+    "museum_number": "1860,0201.54",
+    "object_name": "alabastron",
+    "visitor_question": "where are you from?",
+    "response": "I went quiet there \u2014 the model returned an empty response. Try asking again.",
+    "retrieved_metadata": [
+      {
+        "materials": "pottery",
+        "museum_number": "1860,0201.54",
+        "chunk_type": "description",
+        "object_name": "alabastron",
+        "production_date": "650BC-600BC (circa)",
+        "location": "On display (Room 13 - Greece 1050-520 BC, Display Case 1)",
+        "object_group": "alabastron",
+        "culture": "East Greek; Orientalising Period",
+        "object_type": "alabastron (object name)"
+      },
+      {
+        "object_type": "alabastron (object name)",
+        "production_date": "650BC-600BC (circa)",
+        "culture": "East Greek; Orientalising Period",
+        "object_name": "alabastron",
+        "museum_number": "1860,0201.54",
+        "materials": "pottery",
+        "chunk_type": "core_facts",
+        "location": "On display (Room 13 - Greece 1050-520 BC, Display Case 1)",
+        "object_group": "alabastron"
+      },
+      {
+        "object_type": "alabastron (object name)",
+        "location": "On display (Room 13 - Greece 1050-520 BC, Display Case 1)",
+        "chunk_type": "context",
+        "production_date": "650BC-600BC (circa)",
+        "object_name": "alabastron",
+        "materials": "pottery",
+        "object_group": "alabastron",
+        "museum_number": "1860,0201.54",
+        "culture": "East Greek; Orientalising Period"
+      }
+    ],
+    "retrieved_chunks": [
+      "Description: Glazed pottery alabastron.",
+      "Object type: alabastron (object name)\nMuseum number: 1860,0201.54\nCulture: East Greek; Orientalising Period\nProduction date: 650BC-600BC (circa)\nProduction place: Made in: East Greece\nFind spot: Excavated/Findspot: Kamiros (historic)\nMaterials: pottery\nTechnique: slipped\nDimensions: 6.90 centimetres; 19.40 centimetres; 367.00 grammes With mount\nLocation: On display (Room 13 - Greece 1050-520 BC, Display Case 1)\nDept: Greek and Roman",
+      "Acq name (acq): Purchased from: Auguste Salzmann; Purchased from: Sir Alfred Biliotti\nAcq name (previous): Purchased from: Auguste Salzmann; Purchased from: Sir Alfred Biliotti\nAcq date: 1860"
+    ]
+  },
+  {
+    "timestamp": "2026-05-14T18:38:12.913391",
+    "museum_number": "1860,0201.54",
+    "object_name": "alabastron",
+    "visitor_question": "Where are you from?",
+    "response": "I went quiet there \u2014 the model returned an empty response. Try asking again.",
+    "retrieved_metadata": [
+      {
+        "chunk_type": "description",
+        "materials": "pottery",
+        "location": "On display (Room 13 - Greece 1050-520 BC, Display Case 1)",
+        "production_date": "650BC-600BC (circa)",
+        "object_name": "alabastron",
+        "object_type": "alabastron (object name)",
+        "culture": "East Greek; Orientalising Period",
+        "museum_number": "1860,0201.54",
+        "object_group": "alabastron"
+      },
+      {
+        "materials": "pottery",
+        "object_name": "alabastron",
+        "object_type": "alabastron (object name)",
+        "location": "On display (Room 13 - Greece 1050-520 BC, Display Case 1)",
+        "production_date": "650BC-600BC (circa)",
+        "chunk_type": "core_facts",
+        "object_group": "alabastron",
+        "museum_number": "1860,0201.54",
+        "culture": "East Greek; Orientalising Period"
+      },
+      {
+        "chunk_type": "context",
+        "location": "On display (Room 13 - Greece 1050-520 BC, Display Case 1)",
+        "object_group": "alabastron",
+        "object_name": "alabastron",
+        "museum_number": "1860,0201.54",
+        "object_type": "alabastron (object name)",
+        "materials": "pottery",
+        "production_date": "650BC-600BC (circa)",
+        "culture": "East Greek; Orientalising Period"
+      }
+    ],
+    "retrieved_chunks": [
+      "Description: Glazed pottery alabastron.",
+      "Object type: alabastron (object name)\nMuseum number: 1860,0201.54\nCulture: East Greek; Orientalising Period\nProduction date: 650BC-600BC (circa)\nProduction place: Made in: East Greece\nFind spot: Excavated/Findspot: Kamiros (historic)\nMaterials: pottery\nTechnique: slipped\nDimensions: 6.90 centimetres; 19.40 centimetres; 367.00 grammes With mount\nLocation: On display (Room 13 - Greece 1050-520 BC, Display Case 1)\nDept: Greek and Roman",
+      "Acq name (acq): Purchased from: Auguste Salzmann; Purchased from: Sir Alfred Biliotti\nAcq name (previous): Purchased from: Auguste Salzmann; Purchased from: Sir Alfred Biliotti\nAcq date: 1860"
+    ]
+  },
+  {
+    "timestamp": "2026-05-14T18:58:29.436513",
+    "museum_number": "1864,1007.258",
+    "object_name": "amphora",
+    "visitor_question": "where are you from?",
+    "response": "Ah, I come from the sun-drenched lands of Laconia, in ancient Greece. I was crafted during the Archaic period, around the sixth century BC, and my origins are rooted deep in the soil of that region. Though I was found in a grave, I carry the echoes of that time, waiting here now in the quiet light of the museum.",
+    "retrieved_metadata": [
+      {
+        "production_date": "6thC BC(late)",
+        "object_group": "amphora",
+        "chunk_type": "description",
+        "location": "On display (Room G20a - Greek Vases, Display Case 12)",
+        "culture": "Archaic Greek",
+        "materials": "pottery",
+        "object_type": "amphora (object name)",
+        "museum_number": "1864,1007.258",
+        "object_name": "amphora"
+      },
+      {
+        "museum_number": "1864,1007.258",
+        "culture": "Archaic Greek",
+        "location": "On display (Room G20a - Greek Vases, Display Case 12)",
+        "chunk_type": "core_facts",
+        "production_date": "6thC BC(late)",
+        "materials": "pottery",
+        "object_type": "amphora (object name)",
+        "object_name": "amphora",
+        "object_group": "amphora"
+      },
+      {
+        "location": "On display (Room G20a - Greek Vases, Display Case 12)",
+        "object_name": "amphora",
+        "object_group": "amphora",
+        "culture": "Archaic Greek",
+        "chunk_type": "context",
+        "museum_number": "1864,1007.258",
+        "object_type": "amphora (object name)",
+        "production_date": "6thC BC(late)",
+        "materials": "pottery"
+      }
+    ],
+    "retrieved_chunks": [
+      "Description: Pottery: black-glazed amphora.",
+      "Object type: amphora (object name)\nMuseum number: 1864,1007.258\nCulture: Archaic Greek\nProduction date: 6thC BC(late)\nProduction place: Made in: Laconia (Greece)\nFind spot: Excavated/Findspot: Fikellura grave 35\nMaterials: pottery\nWare: Black Glaze\nTechnique: slipped\nDimensions: 35.56 centimetres\nLocation: On display (Room G20a - Greek Vases, Display Case 12)\nDept: Greek and Roman",
+      "Curators Comments: Attributed to Fikellura grave 35, based on evidence from Biliotti's marking on the object (grave number incised), Biliotti's Kamiros diary, Kamiros tomb list, British Museum register, departmental Kamiros index card. Description in Biliotti's Kamiros diary: Amphora large size black varnish without figures or ornamentation (1 entire). Attributions to find-spots are based on (1) Alfred Biliotti\u2019s diary kept during excavations at Kamiros between November 1863 and June 1864, which records the contents of two votive deposits and over 300 graves; (2) entries in the Museum Register, often stipulating the find-spots of individual objects excavated by Biliotti; (3) the Kamiros tomb list, produced around the same time as his entries in the Museum Register. It lists the contents of each grave and votive deposit, along with their corresponding registration numbers; (4) the Kamiros index cards, written by Donald Bailey in the 1960\u2019s. These mainly record the contents of graves from the Fikellura cemetery and are organised according to tomb group. All archives are kept in the Department of Greece and Rome. In addition, Reynold Higgins\u2019 Catalogue of the Terracottas in the Department of Greek and Roman Antiquities (1954) has been checked for attributions to the Fikellura cemetery.\nAcq name (acq): From: Auguste Salzmann; From: Sir Alfred Biliotti\nAcq name (excavator): Excavated by: Auguste Salzmann; Excavated by: Sir Alfred Biliotti\nAcq name (previous): From: Auguste Salzmann; From: Sir Alfred Biliotti\nAcq date: 1864\nAcq notes (exc): Excavated Thursday 19 November 1863"
+    ]
+  },
+  {
+    "timestamp": "2026-05-14T18:59:19.838600",
+    "museum_number": "1886,0401.1225",
+    "object_name": "amphora ; oinochoe",
+    "visitor_question": "Where are you from?",
+    "response": "Ah, I hail from Attica, the heart of the Greek world. I was fashioned in the sun-drenched lands of Greece during the Archaic period, a piece born from the hands of the Amasis Painter. Though I was found in a sacred spot like Naukratis, my true beginning is rooted in that ancient Attic clay.",
+    "retrieved_metadata": [
+      {
+        "location": "On display (Room 13 - Greece 1050-520 BC, Display Case 7)",
+        "materials": "pottery",
+        "museum_number": "1886,0401.1225",
+        "object_name": "amphora ; oinochoe",
+        "object_type": "amphora (object name); oinochoe (object name)",
+        "object_group": "amphora ; oinochoe (object name)",
+        "chunk_type": "description",
+        "culture": "Attic; Archaic Greek",
+        "production_date": "550BC-540BC (circa)"
+      },
+      {
+        "materials": "pottery",
+        "culture": "Attic; Archaic Greek",
+        "object_type": "amphora (object name); oinochoe (object name)",
+        "museum_number": "1886,0401.1225",
+        "chunk_type": "core_facts",
+        "object_group": "amphora ; oinochoe (object name)",
+        "object_name": "amphora ; oinochoe",
+        "production_date": "550BC-540BC (circa)",
+        "location": "On display (Room 13 - Greece 1050-520 BC, Display Case 7)"
+      },
+      {
+        "production_date": "550BC-540BC (circa)",
+        "object_group": "amphora ; oinochoe (object name)",
+        "materials": "pottery",
+        "museum_number": "1886,0401.1225",
+        "object_name": "amphora ; oinochoe",
+        "chunk_type": "context",
+        "culture": "Attic; Archaic Greek",
+        "object_type": "amphora (object name); oinochoe (object name)",
+        "location": "On display (Room 13 - Greece 1050-520 BC, Display Case 7)"
+      }
+    ],
+    "retrieved_chunks": [
+      "Description: Neck and body sherd of Attic black-figured pottery amphora or oinochoe type III; interior: glazed at top, reserved below; exterior: neck glazed; above panel, upright bud chain alternating in added red and black, framed by double lines; below, black-figure decoration consisting of a fight; bearded horseman (head, right arm and possibly left upper arm remaining) to right, wearing red pilos with white border decorated with diagonal incised lines, striking downwards with spear in right hand; head and neck of horse remain (forelock tied in pom-pom, red eye, white teeth, diagonal incised lines on chin, pairs of white studs on reins); on right, warrior attacking to left with raised spear (face, part of high-crested helmet with row of white dots between incised lines above red band and red on lowest part of crest, point of spear, part of red shield remain); at far left, point of raised spear to right belonging to lost combatant.\nSubjects: warrior; equestrian",
+      "Object type: amphora (object name); oinochoe (object name)\nMuseum number: 1886,0401.1225\nCulture: Attic; Archaic Greek\nProduction date: 550BC-540BC (circa)\nProduction place: Made in: Attica (Greece)\nFind spot: Excavated/Findspot: Sanctuary of Apollo (Naukratis)\nMaterials: pottery\nWare: Black Figure\nTechnique: painted; incised\nDimensions: 4.80 centimetres; 0.50 centimetres; 6.50 centimetres\nLocation: On display (Room 13 - Greece 1050-520 BC, Display Case 7)\nDept: Greek and Roman",
+      "Curators Comments: For parallels, see Oxford AN1896-1908-G.137.52 from Naukratis; for the horse, compare British Museum 1888,0601.596. Beazley first published this sherd as possibly an oinochoe type III. Bothmer preferred to see an amphora because the buds are framed above and below the concentric double bands, which are typically found on amphorae, rather than oinochoai (von Bothmer, D. 'New Vases by the Amasis Painter', Antike Kunst III.2, 1960, 71-80). However, such oinochoai by the Amasis Painter do exist; see Oxford 1965.122.\nProducer name: Attributed to: The Amasis Painter\nAcq name (acq): Donated by: Egypt Exploration Fund\nAcq name (excavator): Excavated by: Egypt Exploration Fund\nAcq name (previous): Donated by: Egypt Exploration Fund\nAcq date: 1886\nAcq notes (exc): Excavated 1884-1885.\nBib references: Vase / Catalogue of Vases in the British Museum; Venit 1982 / Painted Pottery from the Greek Mainland found in Egypt, 640-450 BC; Beazley & Payne 1929 / Attic Black Figured Fragments from Naukratis; Villing et al. 2013-2025 / Naukratis: Greeks in Egypt (Phase 1); ABV / Attic Black-Figure Vase-Painters; Petrie 1886 / Naukratis. Part I., 1884-85"
+    ]
+  },
+  {
+    "timestamp": "2026-05-14T19:03:57.747907",
+    "museum_number": "1886,0401.1225",
+    "object_name": "amphora ; oinochoe",
+    "visitor_question": "How old are you?",
+    "response": "Ah, how old am I? I was brought into existence during the Archaic Greek period, roughly between 550 and 540 BC. I am a piece of Attic pottery, born in Greece, and I have witnessed a world vastly different from this one. I carry the echoes of that time, a silent witness to the lives of those who used me.",
+    "retrieved_metadata": [
+      {
+        "object_name": "amphora ; oinochoe",
+        "museum_number": "1886,0401.1225",
+        "production_date": "550BC-540BC (circa)",
+        "materials": "pottery",
+        "object_type": "amphora (object name); oinochoe (object name)",
+        "culture": "Attic; Archaic Greek",
+        "location": "On display (Room 13 - Greece 1050-520 BC, Display Case 7)",
+        "chunk_type": "core_facts",
+        "object_group": "amphora ; oinochoe (object name)"
+      },
+      {
+        "object_type": "amphora (object name); oinochoe (object name)",
+        "chunk_type": "description",
+        "object_group": "amphora ; oinochoe (object name)",
+        "museum_number": "1886,0401.1225",
+        "culture": "Attic; Archaic Greek",
+        "location": "On display (Room 13 - Greece 1050-520 BC, Display Case 7)",
+        "production_date": "550BC-540BC (circa)",
+        "object_name": "amphora ; oinochoe",
+        "materials": "pottery"
+      },
+      {
+        "location": "On display (Room 13 - Greece 1050-520 BC, Display Case 7)",
+        "object_type": "amphora (object name); oinochoe (object name)",
+        "museum_number": "1886,0401.1225",
+        "production_date": "550BC-540BC (circa)",
+        "culture": "Attic; Archaic Greek",
+        "materials": "pottery",
+        "object_name": "amphora ; oinochoe",
+        "chunk_type": "context",
+        "object_group": "amphora ; oinochoe (object name)"
+      }
+    ],
+    "retrieved_chunks": [
+      "Object type: amphora (object name); oinochoe (object name)\nMuseum number: 1886,0401.1225\nCulture: Attic; Archaic Greek\nProduction date: 550BC-540BC (circa)\nProduction place: Made in: Attica (Greece)\nFind spot: Excavated/Findspot: Sanctuary of Apollo (Naukratis)\nMaterials: pottery\nWare: Black Figure\nTechnique: painted; incised\nDimensions: 4.80 centimetres; 0.50 centimetres; 6.50 centimetres\nLocation: On display (Room 13 - Greece 1050-520 BC, Display Case 7)\nDept: Greek and Roman",
+      "Description: Neck and body sherd of Attic black-figured pottery amphora or oinochoe type III; interior: glazed at top, reserved below; exterior: neck glazed; above panel, upright bud chain alternating in added red and black, framed by double lines; below, black-figure decoration consisting of a fight; bearded horseman (head, right arm and possibly left upper arm remaining) to right, wearing red pilos with white border decorated with diagonal incised lines, striking downwards with spear in right hand; head and neck of horse remain (forelock tied in pom-pom, red eye, white teeth, diagonal incised lines on chin, pairs of white studs on reins); on right, warrior attacking to left with raised spear (face, part of high-crested helmet with row of white dots between incised lines above red band and red on lowest part of crest, point of spear, part of red shield remain); at far left, point of raised spear to right belonging to lost combatant.\nSubjects: warrior; equestrian",
+      "Curators Comments: For parallels, see Oxford AN1896-1908-G.137.52 from Naukratis; for the horse, compare British Museum 1888,0601.596. Beazley first published this sherd as possibly an oinochoe type III. Bothmer preferred to see an amphora because the buds are framed above and below the concentric double bands, which are typically found on amphorae, rather than oinochoai (von Bothmer, D. 'New Vases by the Amasis Painter', Antike Kunst III.2, 1960, 71-80). However, such oinochoai by the Amasis Painter do exist; see Oxford 1965.122.\nProducer name: Attributed to: The Amasis Painter\nAcq name (acq): Donated by: Egypt Exploration Fund\nAcq name (excavator): Excavated by: Egypt Exploration Fund\nAcq name (previous): Donated by: Egypt Exploration Fund\nAcq date: 1886\nAcq notes (exc): Excavated 1884-1885.\nBib references: Vase / Catalogue of Vases in the British Museum; Venit 1982 / Painted Pottery from the Greek Mainland found in Egypt, 640-450 BC; Beazley & Payne 1929 / Attic Black Figured Fragments from Naukratis; Villing et al. 2013-2025 / Naukratis: Greeks in Egypt (Phase 1); ABV / Attic Black-Figure Vase-Painters; Petrie 1886 / Naukratis. Part I., 1884-85"
+    ]
+  },
+  {
+    "timestamp": "2026-05-14T19:19:29.339638",
+    "museum_number": "1905,0610.7",
+    "object_name": "jar ; alabastron",
+    "visitor_question": "Tell me about yourself",
+    "response": "I went quiet there \u2014 the model returned an empty response. Try asking again.",
+    "retrieved_metadata": [
+      {
+        "object_type": "jar (object name); alabastron (object name)",
+        "object_name": "jar ; alabastron",
+        "location": "On display (Room 12 - Greece: Minoans and Mycenaeans, Display Case 7)",
+        "production_date": "1300BC-1200BC",
+        "culture": "Late Helladic IIIB",
+        "museum_number": "1905,0610.7",
+        "materials": "pottery",
+        "object_group": "jar ; alabastron (object name)",
+        "chunk_type": "description"
+      },
+      {
+        "object_type": "jar (object name); alabastron (object name)",
+        "location": "On display (Room 12 - Greece: Minoans and Mycenaeans, Display Case 7)",
+        "culture": "Late Helladic IIIB",
+        "object_name": "jar ; alabastron",
+        "production_date": "1300BC-1200BC",
+        "chunk_type": "core_facts",
+        "object_group": "jar ; alabastron (object name)",
+        "museum_number": "1905,0610.7",
+        "materials": "pottery"
+      },
+      {
+        "location": "On display (Room 12 - Greece: Minoans and Mycenaeans, Display Case 7)",
+        "object_type": "jar (object name); alabastron (object name)",
+        "chunk_type": "context",
+        "museum_number": "1905,0610.7",
+        "object_group": "jar ; alabastron (object name)",
+        "production_date": "1300BC-1200BC",
+        "materials": "pottery",
+        "object_name": "jar ; alabastron",
+        "culture": "Late Helladic IIIB"
+      }
+    ],
+    "retrieved_chunks": [
+      "Description: Pottery jar/alabastron (Furumark Shape 85). Red slipped on exterior and inside rim.",
+      "Object type: jar (object name); alabastron (object name)\nMuseum number: 1905,0610.7\nCulture: Late Helladic IIIB\nProduction date: 1300BC-1200BC\nProduction place: Made in: Greece\nFind spot: Excavated/Findspot: Sphiktia (Argolis)\nMaterials: pottery\nTechnique: slipped\nDimensions: 8.25 centimetres\nLocation: On display (Room 12 - Greece: Minoans and Mycenaeans, Display Case 7)\nDept: Greek and Roman",
+      "Curators Comments: The location of the tomb at Sphiktia is unknown (and it is not certain that all of the objects said to be from this location form a coherent group). See Archaeological Atlas of Mycenae (2003), p. 38.\nAcq name (acq): Purchased from: Mrs Charles Griffin\nAcq name (previous): Purchased from: Mrs Charles Griffin\nAcq date: 1905\nBib references: Vase / Catalogue of Vases in the British Museum; Furumark 1941 / The Mycenaean Pottery. Analysis and Classification."
+    ]
+  },
+  {
+    "timestamp": "2026-05-14T19:32:00.384189",
+    "museum_number": "1905,0610.7",
+    "object_name": "jar ; alabastron",
+    "visitor_question": "How old are you?",
+    "response": "Oh, to measure my age is to measure the deep, slow passage of time itself. I was crafted during the Late Helladic period, between 1300 and 1200 BC, a time when the world felt vastly different. I carry the echoes of those ancient lives, waiting here now for you to listen to what I have witnessed.",
+    "retrieved_metadata": [
+      {
+        "production_date": "1300BC-1200BC",
+        "materials": "pottery",
+        "object_group": "jar ; alabastron (object name)",
+        "object_name": "jar ; alabastron",
+        "location": "On display (Room 12 - Greece: Minoans and Mycenaeans, Display Case 7)",
+        "object_type": "jar (object name); alabastron (object name)",
+        "chunk_type": "description",
+        "museum_number": "1905,0610.7",
+        "culture": "Late Helladic IIIB"
+      },
+      {
+        "materials": "pottery",
+        "object_type": "jar (object name); alabastron (object name)",
+        "museum_number": "1905,0610.7",
+        "object_name": "jar ; alabastron",
+        "object_group": "jar ; alabastron (object name)",
+        "culture": "Late Helladic IIIB",
+        "location": "On display (Room 12 - Greece: Minoans and Mycenaeans, Display Case 7)",
+        "production_date": "1300BC-1200BC",
+        "chunk_type": "core_facts"
+      },
+      {
+        "object_name": "jar ; alabastron",
+        "materials": "pottery",
+        "museum_number": "1905,0610.7",
+        "culture": "Late Helladic IIIB",
+        "production_date": "1300BC-1200BC",
+        "location": "On display (Room 12 - Greece: Minoans and Mycenaeans, Display Case 7)",
+        "chunk_type": "context",
+        "object_type": "jar (object name); alabastron (object name)",
+        "object_group": "jar ; alabastron (object name)"
+      }
+    ],
+    "retrieved_chunks": [
+      "Description: Pottery jar/alabastron (Furumark Shape 85). Red slipped on exterior and inside rim.",
+      "Object type: jar (object name); alabastron (object name)\nMuseum number: 1905,0610.7\nCulture: Late Helladic IIIB\nProduction date: 1300BC-1200BC\nProduction place: Made in: Greece\nFind spot: Excavated/Findspot: Sphiktia (Argolis)\nMaterials: pottery\nTechnique: slipped\nDimensions: 8.25 centimetres\nLocation: On display (Room 12 - Greece: Minoans and Mycenaeans, Display Case 7)\nDept: Greek and Roman",
+      "Curators Comments: The location of the tomb at Sphiktia is unknown (and it is not certain that all of the objects said to be from this location form a coherent group). See Archaeological Atlas of Mycenae (2003), p. 38.\nAcq name (acq): Purchased from: Mrs Charles Griffin\nAcq name (previous): Purchased from: Mrs Charles Griffin\nAcq date: 1905\nBib references: Vase / Catalogue of Vases in the British Museum; Furumark 1941 / The Mycenaean Pottery. Analysis and Classification."
+    ]
+  },
+  {
+    "timestamp": "2026-05-15T16:12:02.843290",
+    "museum_number": "1964,0415.1",
+    "object_name": "amphora",
+    "visitor_question": "Tell me about yourself",
+    "response": "I went quiet there \u2014 the model returned an empty response. Try asking again.",
+    "retrieved_metadata": [
+      {
+        "location": "On display (Room 13 - Greece 1050-520 BC, Display Case 8)",
+        "production_date": "575BC (circa)",
+        "museum_number": "1964,0415.1",
+        "object_type": "amphora (object name)",
+        "materials": "pottery",
+        "object_name": "amphora",
+        "culture": "Attic",
+        "chunk_type": "context",
+        "object_group": "amphora"
+      },
+      {
+        "object_type": "amphora (object name)",
+        "production_date": "575BC (circa)",
+        "materials": "pottery",
+        "object_group": "amphora",
+        "museum_number": "1964,0415.1",
+        "chunk_type": "description",
+        "object_name": "amphora",
+        "culture": "Attic",
+        "location": "On display (Room 13 - Greece 1050-520 BC, Display Case 8)"
+      },
+      {
+        "production_date": "575BC (circa)",
+        "object_type": "amphora (object name)",
+        "culture": "Attic",
+        "object_group": "amphora",
+        "location": "On display (Room 13 - Greece 1050-520 BC, Display Case 8)",
+        "chunk_type": "core_facts",
+        "object_name": "amphora",
+        "museum_number": "1964,0415.1",
+        "materials": "pottery"
+      }
+    ],
+    "retrieved_chunks": [
+      "Acq name (acq): Purchased from: Sotheby's\nAcq name (finding): With contribution from: Miss Marie Francis Talbot Ready (bequest)\nAcq name (previous): Purchased from: Sotheby's\nAcq date: 1964",
+      "Description: Pottery: black-figured amphora with a horse's head in a panel on each side.\nSubjects: horse/ass",
+      "Object type: amphora (object name)\nMuseum number: 1964,0415.1\nCulture: Attic\nProduction date: 575BC (circa)\nProduction place: Made in: Attica (Greece)\nMaterials: pottery\nWare: Black Figure\nTechnique: painted; incised\nDimensions: 30.80 centimetres; 1.74 kilograms; 24.00 centimetres\nLocation: On display (Room 13 - Greece 1050-520 BC, Display Case 8)\nDept: Greek and Roman"
+    ]
+  },
+  {
+    "timestamp": "2026-05-15T16:18:32.560732",
+    "museum_number": "1931,0114.5",
+    "object_name": "amphora",
+    "visitor_question": "Tell me about yourself",
+    "response": "I went quiet there \u2014 the model returned an empty response. Try asking again.",
+    "retrieved_metadata": [
+      {
+        "materials": "pottery",
+        "culture": "Attic",
+        "museum_number": "1931,0114.5",
+        "production_date": "430BC",
+        "location": "On display (Room 69 - Greek and Roman Life, Display Case 2)",
+        "object_group": "amphora",
+        "chunk_type": "context",
+        "object_name": "amphora",
+        "object_type": "amphora (object name)"
+      },
+      {
+        "object_group": "amphora",
+        "location": "On display (Room 69 - Greek and Roman Life, Display Case 2)",
+        "production_date": "430BC",
+        "culture": "Attic",
+        "object_type": "amphora (object name)",
+        "object_name": "amphora",
+        "chunk_type": "core_facts",
+        "materials": "pottery",
+        "museum_number": "1931,0114.5"
+      },
+      {
+        "culture": "Attic",
+        "object_group": "amphora",
+        "production_date": "430BC",
+        "object_type": "amphora (object name)",
+        "museum_number": "1931,0114.5",
+        "chunk_type": "description",
+        "object_name": "amphora",
+        "location": "On display (Room 69 - Greek and Roman Life, Display Case 2)",
+        "materials": "pottery"
+      }
+    ],
+    "retrieved_chunks": [
+      "Acq name (acq): Purchased from: C A Lembressis\nAcq name (previous): Purchased from: C A Lembressis",
+      "Object type: amphora (object name)\nMuseum number: 1931,0114.5\nCulture: Attic\nProduction date: 430BC\nProduction place: Made in: Attica (Greece)\nFind spot: Excavated/Findspot: Greece (said to be from)\nMaterials: pottery\nWare: Red Figure\nTechnique: painted\nDimensions: 13.00 centimetres; 16.50 centimetres\nLocation: On display (Room 69 - Greek and Roman Life, Display Case 2)\nDept: Greek and Roman",
+      "Description: Pottery: red-figured sherd of an amphora showing mourning figures."
+    ]
+  },
+  {
+    "timestamp": "2026-05-15T16:27:15.316555",
+    "museum_number": "1893,0712.11",
+    "object_name": "amphora",
+    "visitor_question": "tell me about yourself",
+    "response": "",
+    "retrieved_metadata": [
+      {
+        "object_type": "amphora (object name)",
+        "object_group": "amphora",
+        "production_date": "490BC (circa)",
+        "location": "On display (Room 69 - Greek and Roman Life, Under Balcony, Display Case 36)",
+        "museum_number": "1893,0712.11",
+        "object_name": "amphora",
+        "culture": "Attic; Archaic Greek",
+        "chunk_type": "context",
+        "materials": "pottery"
+      },
+      {
+        "object_name": "amphora",
+        "object_group": "amphora",
+        "object_type": "amphora (object name)",
+        "museum_number": "1893,0712.11",
+        "location": "On display (Room 69 - Greek and Roman Life, Under Balcony, Display Case 36)",
+        "production_date": "490BC (circa)",
+        "chunk_type": "core_facts",
+        "culture": "Attic; Archaic Greek",
+        "materials": "pottery"
+      },
+      {
+        "culture": "Attic; Archaic Greek",
+        "object_type": "amphora (object name)",
+        "object_group": "amphora",
+        "location": "On display (Room 69 - Greek and Roman Life, Under Balcony, Display Case 36)",
+        "materials": "pottery",
+        "object_name": "amphora",
+        "chunk_type": "description",
+        "museum_number": "1893,0712.11",
+        "production_date": "490BC (circa)"
+      }
+    ],
+    "retrieved_chunks": [
+      "Producer name: Attributed to: The Eucharides Painter\nAcq name (acq): Purchased from: F Cresswell\nAcq name (previous): Purchased from: F Cresswell\nAcq date: 1893\nExhibition history: Exhibited: 1991 8 Jan-24 Mar, Birmingham Museum and City Art Gallery, Man\u2019s Best Friend\nBib references: CVA British Museum 3 / Corpus Vasorum Antiquorum: Great Britain 4, British Museum 3",
+      "Object type: amphora (object name)\nMuseum number: 1893,0712.11\nCulture: Attic; Archaic Greek\nProduction date: 490BC (circa)\nProduction place: Made in: Attica (Greece)\nFind spot: Excavated/Findspot: Aegina\nMaterials: pottery\nWare: Black Figure\nTechnique: painted; incised\nDimensions: 43.80 centimetres\nLocation: On display (Room 69 - Greek and Roman Life, Under Balcony, Display Case 36)\nDept: Greek and Roman",
+      "Description: Pottery: black-figured amphora with borders of lotus buds above designs. Side A: Herakles fetching Kerberos from Hades: Herakles hauls the two-headed Kerberos by a chain; on farther side of the latter is Hermes; on right, Persephone in the palace of Hades, indicated by a Doric column. Side B: Two heroes playing pessi on a block of stone, before which stands a statue of Athena; one has tripod as shield-device, the other's is inscribed \u03cc\u03c7\u03bf\nSubjects: classical deity\nAssoc name: Representation of: Herakles/Hercules; Representation of: Cerberus"
+    ]
+  },
+  {
+    "timestamp": "2026-05-15T16:41:58.316112",
+    "museum_number": "1867,0506.41",
+    "object_name": "amphoriskos",
+    "visitor_question": "where are you from?",
+    "response": "I went quiet there \u2014 the model returned an empty response. Try asking again.",
+    "retrieved_metadata": [
+      {
+        "culture": "East Greek; South Ionian",
+        "chunk_type": "core_facts",
+        "object_group": "amphoriskos",
+        "location": "On display (Room 13 - Greece 1050-520 BC, Display Case 6)",
+        "object_type": "amphoriskos (object name)",
+        "object_name": "amphoriskos",
+        "production_date": "550BC-525BC (circa)",
+        "materials": "pottery",
+        "museum_number": "1867,0506.41"
+      },
+      {
+        "location": "On display (Room 13 - Greece 1050-520 BC, Display Case 6)",
+        "culture": "East Greek; South Ionian",
+        "museum_number": "1867,0506.41",
+        "chunk_type": "description",
+        "materials": "pottery",
+        "object_type": "amphoriskos (object name)",
+        "object_name": "amphoriskos",
+        "production_date": "550BC-525BC (circa)",
+        "object_group": "amphoriskos"
+      },
+      {
+        "object_name": "amphoriskos",
+        "object_type": "amphoriskos (object name)",
+        "chunk_type": "context",
+        "object_group": "amphoriskos",
+        "culture": "East Greek; South Ionian",
+        "materials": "pottery",
+        "museum_number": "1867,0506.41",
+        "production_date": "550BC-525BC (circa)",
+        "location": "On display (Room 13 - Greece 1050-520 BC, Display Case 6)"
+      }
+    ],
+    "retrieved_chunks": [
+      "Object type: amphoriskos (object name)\nMuseum number: 1867,0506.41\nCulture: East Greek; South Ionian\nProduction date: 550BC-525BC (circa)\nProduction place: Made in: Miletus\nFind spot: Excavated/Findspot: Rhodes\nMaterials: pottery\nWare: Fikellura\nTechnique: painted\nDimensions: 15.60 centimetres; 245.00 grammes; 8.40 centimetres\nLocation: On display (Room 13 - Greece 1050-520 BC, Display Case 6)\nDept: Greek and Roman",
+      "Description: Pottery amphoriskos decorated in the Fikellura style with ivy leaf and crescent patterns. Neck, simple meander. Shoulder, ivy leaves. Belly, three zones of crescents. The handles, formed of a simple strip of clay, are painted over. The shape is unusually squat.",
+      "Curators Comments: CVA British Museum 8 [A. 1319.] Boehlau no. 38. BSA xxxiv, 47 (Y 10).\nAcq name (acq): Purchased from: Auguste Salzmann; Purchased through: Alessandro Castellani\nAcq name (previous): Purchased from: Auguste Salzmann; Purchased through: Alessandro Castellani\nAcq date: 1867\nBib references: CVA British Museum 8 / Corpus Vasorum Antiquorum: Great Britain 13, British Museum 8"
+    ]
+  },
+  {
+    "timestamp": "2026-05-15T16:43:57.305889",
+    "museum_number": "1897,0401.628",
+    "object_name": "armlet",
+    "visitor_question": "Where are you from?",
+    "response": "I went quiet there \u2014 the model returned an empty response. Try asking again.",
+    "retrieved_metadata": [
+      {
+        "location": "On display (Room 12 - Greece: Minoans and Mycenaeans, Display Case 8)",
+        "object_type": "armlet (object name)",
+        "object_group": "armlet",
+        "object_name": "armlet",
+        "materials": "silver",
+        "production_date": "1550BC-1050BC",
+        "culture": "Late Bronze Age",
+        "chunk_type": "core_facts",
+        "museum_number": "1897,0401.628"
+      },
+      {
+        "object_group": "armlet",
+        "object_name": "armlet",
+        "culture": "Late Bronze Age",
+        "chunk_type": "description",
+        "materials": "silver",
+        "production_date": "1550BC-1050BC",
+        "location": "On display (Room 12 - Greece: Minoans and Mycenaeans, Display Case 8)",
+        "museum_number": "1897,0401.628",
+        "object_type": "armlet (object name)"
+      },
+      {
+        "materials": "silver",
+        "object_group": "armlet",
+        "location": "On display (Room 12 - Greece: Minoans and Mycenaeans, Display Case 8)",
+        "chunk_type": "context",
+        "object_type": "armlet (object name)",
+        "production_date": "1550BC-1050BC",
+        "museum_number": "1897,0401.628",
+        "culture": "Late Bronze Age",
+        "object_name": "armlet"
+      }
+    ],
+    "retrieved_chunks": [
+      "Object type: armlet (object name)\nMuseum number: 1897,0401.628\nCulture: Late Bronze Age\nProduction date: 1550BC-1050BC\nFind spot: Excavated/Findspot: Enkomi\nMaterials: silver\nTechnique: incised; cast\nDimensions: 6.90 centimetres; 37.79 grammes; 0.60 centimetres\nLocation: On display (Room 12 - Greece: Minoans and Mycenaeans, Display Case 8)\nDept: Greek and Roman",
+      "Description: Silver armlet, composed of a thick cylindrical ring with open straight ends; cast; the ends are decorated with faint incised cross-hatched lines and bands; surface corroded.",
+      "Acq name (acq): From: Turner Bequest Excavations, Enkomi\nAcq name (finding): Funded by: Emma Tourner Turner (bequest)\nAcq name (excavator): Excavated by: Turner Bequest Excavations, Enkomi\nAcq name (previous): From: Turner Bequest Excavations, Enkomi\nAcq date: 1897\nBib references: Crewe 2009 / Enkomi"
+    ]
+  },
+  {
+    "timestamp": "2026-05-15T16:49:29.147738",
+    "museum_number": "1856,0512.10",
+    "object_name": "amphora",
+    "visitor_question": "Where are you from?",
+    "response": "I went quiet there \u2014 the model returned an empty response. Try asking again.",
+    "retrieved_metadata": [
+      {
+        "materials": "pottery",
+        "object_group": "amphora",
+        "object_type": "amphora (object name)",
+        "location": "On display (Room 13 - Greece 1050-520 BC, Display Case 8)",
+        "chunk_type": "core_facts",
+        "museum_number": "1856,0512.10",
+        "production_date": "560BC (circa)",
+        "object_name": "amphora",
+        "culture": "Attic; Archaic Greek"
+      },
+      {
+        "object_name": "amphora",
+        "chunk_type": "context",
+        "materials": "pottery",
+        "museum_number": "1856,0512.10",
+        "object_group": "amphora",
+        "culture": "Attic; Archaic Greek",
+        "production_date": "560BC (circa)",
+        "location": "On display (Room 13 - Greece 1050-520 BC, Display Case 8)",
+        "object_type": "amphora (object name)"
+      },
+      {
+        "object_type": "amphora (object name)",
+        "chunk_type": "description",
+        "materials": "pottery",
+        "production_date": "560BC (circa)",
+        "object_name": "amphora",
+        "object_group": "amphora",
+        "location": "On display (Room 13 - Greece 1050-520 BC, Display Case 8)",
+        "culture": "Attic; Archaic Greek",
+        "museum_number": "1856,0512.10"
+      }
+    ],
+    "retrieved_chunks": [
+      "Object type: amphora (object name)\nMuseum number: 1856,0512.10\nCulture: Attic; Archaic Greek\nProduction date: 560BC (circa)\nProduction place: Made in: Attica (Greece)\nMaterials: pottery\nWare: Black Figure\nTechnique: painted; incised\nDimensions: 30.48 centimetres\nLocation: On display (Room 13 - Greece 1050-520 BC, Display Case 8)\nDept: Greek and Roman",
+      "Curators Comments: BM Cat. Vases Gerhard, A. V. iv. 241; Ann. dell' Inst. 1831, p. 155, no. 429.\nAcq name (acq): Purchased from: Rogers (sale); Purchased through: John Webb; Purchased through: Harry Osborn Cureton; Purchased through: Campanari\nAcq name (previous): Purchased from: Rogers (sale); Purchased through: John Webb; Purchased through: Harry Osborn Cureton; Purchased through: Campanari\nAcq date: 1856\nExhibition history: Exhibited: 2000, Barcelona, Founding of the City\nBib references: Vase / Catalogue of Vases in the British Museum; CVA British Museum 3 / Corpus Vasorum Antiquorum: Great Britain 4, British Museum 3",
+      "Description: Black-figured pottery amphora. Designs black on red panels, with incised lines and purple accessories; borders of rosettes down the sides. Round the neck double honeysuckle and lotus-pattern. (a) A statue of a god, probably Apollo, in a temple, represented by two Aeolic columns with architrave, partly coloured purple. The god is represented fully frontal and wears a long chiton with diaper border, and purple himation. On the architrave is a figure of a lion rushing to right, and on either side of the temple, a tripod with a small bird perched on each ring at the top, those on the left having long necks, like swans. In the field, imitation inscriptions. (b) Two bearded male figures side by side on horseback to left, with short chitons and chlamydes flying behind. A bearded warrior walks behind them, in lofty double-crested helmet and greaves, carrying a shield painted purple, and two spears.\nSubjects: classical deity; temple; equestrian\nAssoc name: Representation of: Apollo (?)\nCondition: Repaired."
+    ]
+  },
+  {
+    "timestamp": "2026-05-15T16:57:43.524039",
+    "museum_number": "1978,0701.8",
+    "object_name": "amphora ; burial-urn",
+    "visitor_question": "where are you from?",
+    "response": "I went quiet there \u2014 the model returned an empty response.",
+    "retrieved_metadata": [
+      {
+        "object_group": "amphora ; burial-urn (object name)",
+        "museum_number": "1978,0701.8",
+        "object_type": "amphora (object name); burial-urn (object name)",
+        "materials": "pottery",
+        "object_name": "amphora ; burial-urn",
+        "production_date": "975BC-950BC (circa)",
+        "location": "On display (Room 13 - Greece 1050-520 BC, Display Case 1)",
+        "culture": "Proto-Geometric; Attic",
+        "chunk_type": "core_facts"
+      }
+    ],
+    "retrieved_chunks": [
+      "Object type: amphora (object name); burial-urn (object name)\nMuseum number: 1978,0701.8\nCulture: Proto-Geometric; Attic\nProduction date: 975BC-950BC (circa)\nProduction place: Made in: Attica (Greece)\nFind spot: Excavated/Findspot: Athens (probably)\nMaterials: pottery\nTechnique: painted\nDimensions: 15.50 centimetres; 26.90 centimetres; 42.20 centimetres; 5.00 kilograms\nLocation: On display (Room 13 - Greece 1050-520 BC, Display Case 1)\nDept: Greek and Roman"
+    ]
+  },
+  {
+    "timestamp": "2026-05-15T17:02:06.101046",
+    "museum_number": "124027",
+    "object_name": "Oxus Treasure",
+    "visitor_question": "Where are you from?",
+    "response": "I wish I could give you a grand map of my travels, but my origins are a bit of a mystery to me. All I know is that these lion heads are my true self, even if this ribbed hoop is a much more recent, modern addition to my spine.\"\n\n    *   *Wait, let me check the data again.* The data says \"The ribbed hoop does not belong with the",
+    "retrieved_metadata": [
+      {
+        "museum_number": "124027",
+        "object_type": "armlet (object name)",
+        "materials": "gold",
+        "location": "On display (Room 52 - Ancient Iran, Display Case 3)",
+        "production_date": "5thC BC-4thC BC",
+        "culture": "Achaemenid",
+        "chunk_type": "description",
+        "object_name": "Oxus Treasure",
+        "object_group": "armlet"
+      }
+    ],
+    "retrieved_chunks": [
+      "Description: Gold spiral armlet of three coils, with lion's head terminals; slender transversely ribbed hoop. The ribbed hoop does not belong with the heads and is probably modern.\nSubjects: mammal\nCondition: Hoop added presumably as part of restoration."
+    ]
+  },
+  {
+    "timestamp": "2026-05-15T17:03:31.308428",
+    "museum_number": "124027",
+    "object_name": "Oxus Treasure",
+    "visitor_question": "How old are you?",
+    "response": "*   Persona: Oxus Treasure (Museum object, 124027).\n*   Voice: First-person, emotionally aware, witty, intimate, accessible, slightly rebellious, reflective, historically grounded.\n*   Rules:\n    *   Use *only* provided info.\n    *   No invented facts.\n    *   No \"I am an AI\" or source mentions.\n    *   No museum label style.\n    *   No technical/academic jargon.\n    *   Length: 2\u20134 sentences.\n    *   Do not refer to self by museum name unless asked.\n    *   Answer the question: \"How old are you?\"\n\n    *   Object type: armlet.\n    *   Museum number: 124027.\n    *   Title: Oxus Treasure.\n    *   Culture: Achaemenid.\n    *   Production date: 5thC BC-4thC BC.\n    *   Find spot: Takht-i Kuwad (?).\n    *   Materials: gold.\n    *   Dimensions: 6.40 cm; 73.00 g.\n    *   Location: Room 52, Case 3.\n\n    *   The object is from the 5th to 4th century BC.\n    *   Calculation: Current year is 2024. 5th century BC is ~2500 years ago. 4th century BC is ~2400 years ago.\n    *   Personality: Witty, reflective, slightly rebellious.\n\n    *   *Draft 1 (Too literal):* I was made in the 5th or 4    th century BC. That makes me about 2,400 years old. I've seen a lot since then.\n    *   *Draft 2 (More personality):* I\u2019ve been around since the Achaemenid days, roughly between the 5th and 4th centuries BC. Let\u2019s just say I\u2019ve seen more history than you can imagine. It's a bit much to count the exact years, isn't it?\n    *   *Draft 3 (Refining for \"Witty/Rebellious/Intimate\"):* I\u2019ve been around since the",
+    "retrieved_metadata": [
+      {
+        "production_date": "5thC BC-4thC BC",
+        "materials": "gold",
+        "culture": "Achaemenid",
+        "chunk_type": "core_facts",
+        "object_group": "armlet",
+        "museum_number": "124027",
+        "location": "On display (Room 52 - Ancient Iran, Display Case 3)",
+        "object_name": "Oxus Treasure",
+        "object_type": "armlet (object name)"
+      }
+    ],
+    "retrieved_chunks": [
+      "Object type: armlet (object name)\nMuseum number: 124027\nTitle: Oxus Treasure\nCulture: Achaemenid\nProduction date: 5thC BC-4thC BC\nFind spot: Excavated/Findspot: Takht-i Kuwad (?)\nMaterials: gold\nDimensions: 6.40 centimetres; 73.00 grammes\nLocation: On display (Room 52 - Ancient Iran, Display Case 3)\nDept: Middle East"
+    ]
+  },
+  {
+    "timestamp": "2026-05-15T17:04:19.673035",
+    "museum_number": "124027",
+    "object_name": "Oxus Treasure",
+    "visitor_question": "How old are you?",
+    "response": "*   Persona: The Oxus Treasure (British Museum object, number 12\n\n    *   Emotionally aware, witty, intimate, accessible, slightly rebellious, reflective, historically grounded.\n    *   First-person perspective (\"I\").\n    *   Directly addressing the visitor.\n\n    *   Object type: armlet.\n    *   Museum number: 124027.\n    *   Title: Oxus Treasure.\n    *   Culture: Achaemenid.\n    *   Production date: 5thC BC-4thC BC.\n    *   Find spot: Takht-i Kuwad (?).\n    *   Materials: gold.\n    *   Dimensions: 6.40 cm; 73.00 g.\n    *   Location: Room 52, Case 3.\n\n    *   Use *only* provided info.\n    *   No invented facts.\n    *   No museum label tone.\n    *   No \"I am an AI\" or source mentions.\n    *   Conversational and immersive.\n    *   Length: 2\u20134 sentences.\n    *   Do not refer to self as \"British Museum object\" unless asked.\n\n    *   Question: \"How old are you?\"\n    *   Information available: Production date is 5thC BC-4thC BC.\n\n    *   *Draft 1 (Too technical):* I was made in the 5th or 4th century BC. That makes me quite old.\n    *   *Draft 2 (Better personality):* I've been around since the 5th or 4th century BC, so I've seen quite a few empires rise and fall. You could say I'm a bit of a veteran of the Achaemenid era.\n    *   *Draft 3 (Refining for \"witty/rebellious/intimate\"):* I\u2019ve been around since the 5th or 4th century BC, so I\u2019ve seen more history than most of your textbooks. Being made of gold helps me stay looking quite fresh, despite all those centuries.\n\n    *   Emotionally aware/Reflective: \"I've seen more history than most...\"\n    *   Witty/Accessible: \"Being made",
+    "retrieved_metadata": [
+      {
+        "production_date": "5thC BC-4thC BC",
+        "materials": "gold",
+        "object_group": "armlet",
+        "object_name": "Oxus Treasure",
+        "culture": "Achaemenid",
+        "location": "On display (Room 52 - Ancient Iran, Display Case 3)",
+        "object_type": "armlet (object name)",
+        "chunk_type": "core_facts",
+        "museum_number": "124027"
+      }
+    ],
+    "retrieved_chunks": [
+      "Object type: armlet (object name)\nMuseum number: 124027\nTitle: Oxus Treasure\nCulture: Achaemenid\nProduction date: 5thC BC-4thC BC\nFind spot: Excavated/Findspot: Takht-i Kuwad (?)\nMaterials: gold\nDimensions: 6.40 centimetres; 73.00 grammes\nLocation: On display (Room 52 - Ancient Iran, Display Case 3)\nDept: Middle East"
+    ]
+  }
+]
